@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planterday - Discover the Perfect Plants</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-layer"></div>
+    <div id="leaves-container"></div>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">🌿</span>
+            <div class="logo-text">
+                <span class="main-l">Planterday</span>
+                <span class="sub-l">Your Mission-Driven Plant Shop</span>
+            </div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="social-icons">
+            <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Discover the <br>Perfect Plants</h1>
+                <p>At Planterday, we curate the best indoor plants that not only beautify your home but also purify your air and uplift your mood.</p>
+                <button class="btn-shop">
+                    <span class="cart-icon">🛒</span> Shop now
+                </button>
+            </div>
+            <div class="hero-image-container">
+                <div class="circle-frame"></div>
+                <img src="extracted_assets/40f3c18b9e67881bf754cbeb64470833e7c92015.png" alt="Hanging Pothos" class="main-plant">
+            </div>
+        </section>
+
+        <section class="featured">
+            <div class="product-gallery">
+                <!-- Large Active Featured Card -->
+                <div class="featured-active-card" id="featured-card">
+                    <div class="active-card-bg" id="card-bg-blur"></div>
+                    <img src="extracted_assets/bd8c5f1d882b1bd6f53e3658d773800a7b5fbf72.png" alt="Rubber Plant" class="active-plant-img" id="featured-image">
+                    <div class="active-card-content">
+                        <h3 id="featured-price">$20.02</h3>
+                        <h4 id="featured-title">Cactus</h4>
+                        <p id="featured-desc">It's prickly, its hard, it's a cactus.</p>
+                        <button class="btn-details">More Details ></button>
+                    </div>
+                </div>
+
+                <!-- Horizontal Thumbnails Row -->
+                <div class="thumbnails-container">
+                    <span class="featured-label">FEATURED PRODUCTS</span>
+                    <div class="thumbnails-row">
+                        <div class="thumb-card active" data-index="0">
+                            <img src="extracted_assets/bd8c5f1d882b1bd6f53e3658d773800a7b5fbf72.png" alt="Rubber">
+                            <span class="thumb-name">Evil Rubber</span>
+                        </div>
+                        <div class="thumb-card" data-index="1">
+                            <img src="extracted_assets/a6941ad70ad2b7eafa6e3b34a295ef62b41e0007.png" alt="Heart Plant">
+                            <span class="thumb-name">Heart Leaf</span>
+                        </div>
+                        <div class="thumb-card" data-index="2">
+                            <img src="extracted_assets/b3ca9d87968cf176d183c875f406cb52b0574a90.png" alt="Tall Leaf">
+                            <span class="thumb-name">Tall Leafy</span>
+                        </div>
+                        <div class="thumb-card" data-index="3">
+                            <img src="extracted_assets/b7a24f81b2e20ad39d557281a08aec7831d60df8.png" alt="Shuma Gorath">
+                            <span class="thumb-name">Shuma Gorath</span>
+                        </div>
+                        <div class="thumb-card" data-index="4">
+                            <img src="extracted_assets/fa53718b1daf6baa362c97c4236d5b55d00d933a.png" alt="Monstera">
+                            <span class="thumb-name">Monstera</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mission reveal">
+            <div class="mission-image">
+                <img src="extracted_assets/81ab7c9f3948332687a413cad5b7f180364aec09.png" alt="Our Mission Plant">
+                <div class="mission-badge">SINCE 2021</div>
+            </div>
+            <div class="mission-content">
+                <span class="section-tag">OUR MISSION</span>
+                <h2>Building Brighter <br>Greener Spaces</h2>
+                <p>We believe that plants are more than just decoration; they are essential companions for mental clarity and well-being. Our mission is to make high-quality greenery accessible to everyone, regardless of their space or experience level.</p>
+                <div class="mission-stats">
+                    <div class="stat">
+                        <span class="stat-num">15k+</span>
+                        <span class="stat-label">Happy Plants</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Sustainable</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories reveal">
+            <span class="section-tag center">PLANT COLLECTIONS</span>
+            <h2 class="center">Find Your Perfect Match</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="extracted_assets/19da90a6956cf3df685730ef4511ce7af120a613.png" alt="Low Light">
+                    <h4>Low Light</h4>
+                    <p>Perfect for dim corners</p>
+                </div>
+                <div class="category-card">
+                    <img src="extracted_assets/791e4273b5f3fe057cc0ce8a63842efd16b0a4bb.png" alt="Pet Friendly">
+                    <h4>Pet Friendly</h4>
+                    <p>Safe for your furry friends</p>
+                </div>
+                <div class="category-card">
+                    <img src="extracted_assets/41f826b5496ab0f19729efe1e3de996a0ef757e7.png" alt="New Arrival">
+                    <h4>New Arrivals</h4>
+                    <p>Fresh from our nursery</p>
+                </div>
+                <div class="category-card">
+                    <img src="extracted_assets/5efd7a32bc7860f727863436f76c19fe713b82db.png" alt="Fast Growing">
+                    <h4>Fast Growing</h4>
+                    <p>Watch them reach the sky</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">🌿</span>
+                    <span class="main-l">Planterday</span>
+                </div>
+                <p>Uplifting moods and purifying air, one plant at a time. Join our community of plant lovers.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#">About Us</a>
+                <a href="#">Shop</a>
+                <a href="#">Care Guides</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Join the Nursery</h4>
+                <p>Get tips and exclusive offers.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Your email">
+                    <button>Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Planterday. All rights reserved. Crafted for Firefox excellence.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Plant Data
+        const plants = [
+            {
+                name: "Evil Rubber",
+                price: "$29.99",
+                desc: "Designed to handle high incoming spin and produce unusual ball trajectories.",
+                img: "extracted_assets/bd8c5f1d882b1bd6f53e3658d773800a7b5fbf72.png"
+            },
+            {
+                name: "Heart Leaf",
+                price: "$15.50",
+                desc: "A romantic and easy-to-grow trailing plant that symbolizes love and persistence.",
+                img: "extracted_assets/a6941ad70ad2b7eafa6e3b34a295ef62b41e0007.png"
+            },
+            {
+                name: "Tall Leafy",
+                price: "$45.00",
+                desc: "Makes a bold statement with its vertical growth and lush, vibrant foliage.",
+                img: "extracted_assets/b3ca9d87968cf176d183c875f406cb52b0574a90.png"
+            },
+            {
+                name: "Shuma Gorath",
+                price: "$60.00",
+                desc: "An exotic, multi-dimensional plant with unique texture and mystical appearance.",
+                img: "extracted_assets/b7a24f81b2e20ad39d557281a08aec7831d60df8.png"
+            },
+            {
+                name: "Monstera Del.",
+                price: "$35.25",
+                desc: "The classic swiss-cheese plant, perfect for creating a tropical vibe in any room.",
+                img: "extracted_assets/fa53718b1daf6baa362c97c4236d5b55d00d933a.png"
+            }
+        ];
+
+        // Featured Switcher Logic (New Horizontal Layout)
+        const thumbCards = document.querySelectorAll('.thumb-card');
+        const activeCard = document.getElementById('featured-card');
+        const featuredPrice = document.getElementById('featured-price');
+        const featuredTitle = document.getElementById('featured-title');
+        const featuredDesc = document.getElementById('featured-desc');
+        const featuredImage = document.getElementById('featured-image');
+
+        thumbCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const index = card.getAttribute('data-index');
+                const plant = plants[index];
+
+                // Update Active State for Thumbs
+                thumbCards.forEach(c => c.classList.remove('active'));
+                card.classList.add('active');
+
+                // Start Transition Animation for Active Card
+                featuredImage.style.transform = 'translateY(0px) scale(0.9)';
+                featuredImage.style.opacity = '0';
+                
+                [featuredPrice, featuredTitle, featuredDesc].forEach((el, i) => {
+                    el.style.transform = 'translateX(20px)';
+                    el.style.opacity = '0';
+                    el.style.transition = `all 0.4s ease ${i * 0.05}s`;
+                });
+
+                setTimeout(() => {
+                    // Update Content
+                    featuredPrice.textContent = plant.price;
+                    featuredTitle.textContent = plant.name;
+                    featuredDesc.textContent = plant.desc;
+                    featuredImage.src = plant.img;
+
+                    // End Transition Animation
+                    featuredImage.style.transform = 'translateY(0px) scale(1)';
+                    featuredImage.style.opacity = '1';
+
+                    [featuredPrice, featuredTitle, featuredDesc].forEach(el => {
+                        el.style.transform = 'translateX(0)';
+                        el.style.opacity = '1';
+                    });
+                }, 400);
+            });
+        });
+
+        // Floating leaves animation
+        const leafAssets = [
+            '1a6611bad0bc1f68e0f487bcf667e5b9f6295028.png',
+            '140bb8afec4b8447da33d6ca7c5a21ed377d9e1a.png',
+            '7b4b50387454a263c3ead97033917d680bc49111.png'
+        ];
+        const container = document.getElementById('leaves-container');
+        for (let i = 0; i < 8; i++) {
+            const leaf = document.createElement('img');
+            leaf.src = `extracted_assets/${leafAssets[Math.floor(Math.random()*3)]}`;
+            leaf.className = 'floating-leaf';
+            leaf.style.left = Math.random() * 80 + 10 + 'vw';
+            leaf.style.top = Math.random() * 60 + 10 + 'vh';
+            leaf.style.width = (Math.random() * 50 + 30) + 'px';
+            leaf.style.animationDelay = Math.random() * 5 + 's';
+            container.appendChild(leaf);
+        }
+
+        // Scroll Reveal Animation (Intersection Observer)
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
