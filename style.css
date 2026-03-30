@@ -630,50 +630,241 @@ footer {
     font-size: 0.9rem;
 }
 
-/* Responsive */
-@media (max-width: 1200px) {
-
-    header,
-    .hero,
-    .featured,
-    .mission,
-    .categories,
-    footer {
-        padding-left: 40px;
-        padding-right: 40px;
-    }
-
-    .mission {
+/* Responsive - Tablet */
+@media (max-width: 1024px) {
+    .hero {
         flex-direction: column;
         text-align: center;
+        padding: 0px 40px 60px;
     }
 
-    .mission-stats {
+    .hero-content {
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+
+    h1 {
+        font-size: 4rem;
+    }
+
+    .hero-image-container {
+        width: 400px;
+        height: 400px;
+    }
+
+    .circle-frame {
+        width: 380px;
+        height: 380px;
+    }
+
+    .product-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .featured-active-card {
+        width: 100%;
+        min-width: auto;
+        height: auto;
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .active-plant-img {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        width: 200px;
+        transform: translateY(0);
+        margin: 0 auto;
+    }
+
+    .active-card-content {
+        margin-left: 0;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .thumbnails-row {
         justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .thumb-card {
+        width: 150px;
+        min-width: 150px;
+        height: 200px;
+    }
+
+    .thumb-card img {
+        height: 100px;
     }
 
     .footer-grid {
         grid-template-columns: 1fr 1fr;
+        gap: 40px;
     }
 }
 
+/* Responsive - Mobile */
 @media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 30px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 0px 20px 40px;
+    }
+
     h1 {
-        font-size: 3rem;
+        font-size: 2.5rem;
     }
 
-    .product-grid {
-        flex-direction: column-reverse;
-        align-items: center;
+    .hero-image-container {
+        width: 300px;
+        height: 300px;
     }
 
-    .main-card {
-        width: 100%;
-        height: auto;
-        min-height: 480px;
+    .circle-frame {
+        width: 280px;
+        height: 280px;
+    }
+
+    .main-plant {
+        width: 70%;
+        margin-top: -30px;
+    }
+
+    .featured {
+        padding: 80px 20px 60px;
+    }
+
+    .featured-label {
+        display: block;
+        text-align: center;
+    }
+
+    .featured-active-card {
+        padding: 20px;
+    }
+
+    .active-plant-img {
+        width: 150px;
+    }
+
+    .active-card-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .active-card-content h4 {
+        font-size: 1rem;
+    }
+
+    .thumbnails-row {
+        gap: 10px;
+    }
+
+    .thumb-card {
+        width: 120px;
+        min-width: 120px;
+        height: 160px;
+        padding: 15px 10px;
+    }
+
+    .thumb-card img {
+        height: 80px;
+    }
+
+    .thumb-name {
+        font-size: 0.75rem;
+    }
+
+    .mission {
+        padding: 60px 20px;
+        gap: 40px;
+    }
+
+    .mission h2 {
+        font-size: 2rem;
+    }
+
+    .mission-stats {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .categories {
+        padding: 60px 20px;
+    }
+
+    .categories h2.center {
+        font-size: 2rem;
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 60px 20px 30px;
     }
 
     .footer-grid {
         grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .footer-brand p {
+        max-width: 100%;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .btn-shop {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+
+    .hero-image-container {
+        width: 250px;
+        height: 250px;
+    }
+
+    .circle-frame {
+        width: 230px;
+        height: 230px;
+    }
+
+    .featured-active-card {
+        border-radius: 15px;
+    }
+
+    .btn-details {
+        padding: 8px 18px;
+        font-size: 0.8rem;
     }
 }
